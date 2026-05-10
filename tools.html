@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Self-Help Tools</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Font Awesome for Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        body {
+            font-family: Book Antiqua;
+            margin: 0;
+            padding: 0;
+            background: url('https://www.pixelstalk.net/wp-content/uploads/image12/Aesthetic-green-wallpaper-with-a-gentle-abstract-design-that-evokes-tranquility-and-sophistication.jpg') no-repeat center center/cover;
+
+        }
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            margin-top: 10px;
+            padding: 20px 0;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            margin: 50px;
+            padding: 50px;
+            background-color: #010113;
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+            padding: 10px;
+            background: #a9b8906e;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+            margin-top: 100px;
+        }
+        h1, h2 {
+            text-align: center;
+            color: #333;
+            padding: 50px
+        }
+        .tool {
+            margin-bottom: 20px;
+            padding: 15px;
+            background: #96bd9c8a;
+            border-left: 5px solid #7f925e;
+            border-radius: 50px;
+        }
+        .tool h2 {
+            margin-top: 5;
+        }
+        .benefits, .steps {
+            margin-left: 20px;
+        }
+        .timer {
+            text-align: center;
+            margin-top: 20px;
+            padding: 15px;
+
+        }
+        .circle {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            background: #7f925e;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            font-weight: bold;
+            margin: auto;
+            margin-top: 20px;
+            cursor: pointer;
+        }
+
+    </style>
+<!-- Navigation Bar -->
+<header>
+  <nav>
+      <div class="logo">
+          <img src="C:\Users\PMYLS\mindcare\immages\MindCare__1_-removebg-preview.png" alt="Mental Health Hub Logo">
+      </div>
+      <ul>
+          <li><a href="home.html">Home</a></li>
+          <li><a href="consult.html">Book an Appointment</a></li>
+          <li><a href="tools.html">Self-Help Tools</a></li>
+          <li><a href="about us.html">About Us</a></li>
+          <li><a href="resources.html">Resources</a></li>
+          <li><a href="contact_us.html">Contact Us</a></li>
+          
+      </ul>
+  </nav>
+</header>
+</head>
+<body>
+    <div class="container">
+        <h1>Self-Help Tools</h1>
+        
+        <div class="tool">
+            <h2>Guided Breathing</h2>
+            <p><strong>Benefits:</strong></p>
+            <ul class="benefits">
+                <li>Reduces stress and anxiety</li>
+                <li>Improves focus and relaxation</li>
+                <li>Enhances oxygen flow to the brain</li>
+            </ul>
+            <p><strong>How to do it:</strong></p>
+            <ol class="steps">
+                <li>Sit in a comfortable position.</li>
+                <li>Close your eyes and take a deep breath in through your nose for 4 seconds.</li>
+                <li>Hold the breath for 4 seconds.</li>
+                <li>Exhale slowly through your mouth for 6 seconds.</li>
+                <li>Repeat for the desired duration.</li>
+            </ol>
+            <div class="timer">
+                <label for="duration">Choose Duration: </label>
+                <input type="number" id="duration" min="10" value="30">
+                <div id="countdownDisplay"></div>
+                <div class="circle" id="breathingCircle" onclick="toggleBreathingExercise()">▷</div>
+                <audio id="breathAudio" src="immages\zen-cascade-meditation-spa-relaxation-music-252902.mp3"></audio>
+            </div>
+        </div>
+
+        <div class="tool">
+                <h2>Meditation</h2>
+                <p><strong>Benefits:</strong></p>
+                <ul class="benefits">
+                    <li>Promotes relaxation and mindfulness</li>
+                    <li>Improves emotional well-being</li>
+                    <li>Enhances focus and awareness</li>
+                </ul>
+                <p><strong>How to do it:</strong></p>
+                <ol class="steps">
+                    <li>Find a quiet, comfortable space.</li>
+                    <li>Close your eyes and focus on your breath.</li>
+                    <li>Let go of distractions and negative thoughts.</li>
+                    <li>Remain still and mindful for a few minutes.</li>
+                    <li>Gradually bring awareness back to your surroundings.</li>
+                </ol>
+                <div class="timer">
+                    <label for="meditationDuration">Choose Duration: </label>
+                    <input type="number" id="meditationDuration" min="10" value="60">
+                    <div id="countdownDisplay"></div>
+                    <div class="circle" onclick="toggleMeditation()">▷</div>
+                    <video id="meditationVideo" width="320" height="240">
+                        <source src="immages\10MinuteMeditationForAnxietyYTFinal.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                    <audio id="meditationAudio" src="immages\meditation-relaxing-music-293922.mp3" loop></audio>
+                </div>
+        </div>
+        
+
+        <!DOCTYPE html>
+        <html lang="en">
+        <head>
+          <meta charset="UTF-8">
+          <title>Relaxing Soundscapes</title>
+          <style>
+            body {
+              font-family: Arial, sans-serif;
+              background-color: #54ad1d;
+              padding: 40px;
+            }
+        
+            .tool {
+              background-color: #89a18586;
+              padding: 30px;
+              border-radius: 15px;
+              max-width: 1500px;
+              margin: auto;
+              box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+            }
+        
+            h2 {
+              text-align: center;
+              color: #375e3d;
+            }
+        
+            ul.benefits, ol.steps {
+              margin-bottom: 20px;
+              padding-left: 20px;
+            }
+        
+            .timer {
+              text-align: center;
+            }
+        
+            select, input[type="range"] {
+              margin-top: 10px;
+              padding: 6px;
+              border-radius: 8px;
+              border: 1px solid #ccc;
+              width: 50%;
+            }
+        
+            /* Circular button */
+            .circle-btn {
+              margin-top: 20px;
+              width: 60px;
+              height: 60px;
+              background-color: #7f925e;
+              border: none;
+              border-radius: 50%;
+              cursor: pointer;
+              display: inline-flex;
+              align-items: center;
+              justify-content: center;
+              font-size: 24px;
+              color: white;
+              transition: background-color 0.3s;
+            }
+        
+            .circle-btn:hover {
+              background-color: #7f925e;
+            }
+        
+            .volume-label {
+              display: block;
+              margin-top: 15px;
+              font-size: 0.95rem;
+              color: #333;
+            }
+        
+            .icon {
+              pointer-events: none;
+            }
+          </style>
+        </head>
+        <body>
+        
+        <div class="tool">
+          <h2>Relaxing Soundscapes</h2>
+          <p><strong>Benefits:</strong></p>
+          <ul class="benefits">
+            <li>Reduces stress and promotes relaxation</li>
+            <li>Improves sleep quality</li>
+            <li>Creates a calm, peaceful environment</li>
+          </ul>
+        
+          <p><strong>How to use:</strong></p>
+          <ol class="steps">
+            <li>Select a relaxing sound from the options below.</li>
+            <li>Use the toggle button to play/pause.</li>
+            <li>Adjust the volume slider as needed.</li>
+          </ol>
+        
+          <div class="timer">
+            <label for="sound">Choose a Sound:</label><br>
+            <select id="sound">
+              <option value="immages/Rain(chosic.com).mp3">Rain</option>
+              <option value="immages/gentle-ocean-waves-mix-2018-19693.mp3">Ocean Waves</option>
+              <option value="immages/birds-chirping-calm-173695.mp3">Birdsong</option>
+            </select><br>
+        
+            <label class="volume-label" for="volumeControl">Volume:</label>
+            <input type="range" id="volumeControl" min="0" max="1" step="0.01" value="0.5">
+        
+            <br>
+            <button class="circle-btn" onclick="toggleSound()" id="toggleButton">
+              <span class="icon" id="buttonIcon">▷</span>
+            </button>
+        
+            <audio id="soundPlayer"></audio>
+          </div>
+        </div>
+        
+        <script>
+          const soundPlayer = document.getElementById('soundPlayer');
+          const soundSelect = document.getElementById('sound');
+          const volumeSlider = document.getElementById('volumeControl');
+          const buttonIcon = document.getElementById('buttonIcon');
+        
+          let isPlaying = false;
+        
+          function toggleSound() {
+            const selectedSound = soundSelect.value;
+        
+            if (!isPlaying) {
+              soundPlayer.src = selectedSound;
+              soundPlayer.volume = volumeSlider.value;
+              soundPlayer.play();
+              buttonIcon.textContent = "⏸";
+              isPlaying = true;
+            } else {
+              soundPlayer.pause();
+              buttonIcon.textContent = "▷";
+              isPlaying = false;
+            }
+          }
+        
+          // Update volume when slider changes
+          volumeSlider.addEventListener('input', () => {
+            soundPlayer.volume = volumeSlider.value;
+          });
+        
+          // Reset when sound ends
+          soundPlayer.addEventListener('ended', () => {
+            buttonIcon.textContent = "▷";
+            isPlaying = false;
+          });
+        </script>
+        
+        </body>
+        </html>
+        
+    <script>
+        let breathingActive = false;
+        function toggleBreathingExercise() {
+            let audio = document.getElementById("breathAudio");
+            let button = document.getElementById("breathingCircle");
+            if (!breathingActive) {
+                audio.play();
+                button.textContent = "Breathe In";
+                let interval = setInterval(() => {
+                    button.textContent = button.textContent === "Breathe In" ? "Breathe Out" : "Breathe In";
+                }, 4000);
+                button.dataset.interval = interval;
+            } else {
+                audio.pause();
+                audio.currentTime = 0;
+                clearInterval(button.dataset.interval);
+                button.textContent = "Ready";
+            }
+            breathingActive = !breathingActive;
+        }
+    </script>
+    <script>
+        let meditationActive = false;
+        let countdownInterval;
+
+        function toggleMeditation() {
+            let audio = document.getElementById("meditationAudio");
+            let video = document.getElementById("meditationVideo");
+            let button = document.querySelector(".circle");
+            let countdownDisplay = document.getElementById("countdownDisplay");
+            let duration = parseInt(document.getElementById("meditationDuration").value);
+            
+            if (!meditationActive) {
+                audio.play();
+                video.play();
+                button.textContent = "Stop";
+                
+                countdownDisplay.textContent = duration;
+                countdownInterval = setInterval(() => {
+                    duration--;
+                    countdownDisplay.textContent = duration;
+                    if (duration <= 0) {
+                        clearInterval(countdownInterval);
+                        toggleMeditation();
+                    }
+                }, 1000);
+            } else {
+                clearInterval(countdownInterval);
+                audio.pause();
+                audio.currentTime = 0;
+                video.pause();
+                video.currentTime = 0;
+                countdownDisplay.textContent = "Stopped";
+                button.textContent = "Start";
+            }
+            meditationActive = !meditationActive;
+        }
+    </script>
+</body>
+</html>

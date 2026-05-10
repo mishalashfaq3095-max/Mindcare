@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mental Health Site - Login/Register</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Trigger Buttons -->
+  <button onclick="showModal('loginModal')">Login</button>
+  <button onclick="showModal('registerModal')">Sign Up</button>
+
+  <!-- Login Modal -->
+  <div id="loginModal" class="modal">
+    <form action="login.php" method="post" class="modal-content">
+      <span onclick="closeModal('loginModal')" class="close">&times;</span>
+      <h2>Login</h2>
+      <input type="email" name="email" placeholder="Email" required>
+      <input type="password" name="password" placeholder="Password" required>
+      <button type="submit">Login</button>
+    </form>
+  </div>
+
+  <!-- Register Modal -->
+  <div id="registerModal" class="modal">
+    <form action="register.php" method="post" class="modal-content">
+      <span onclick="closeModal('registerModal')" class="close">&times;</span>
+      <h2>Sign Up</h2>
+      <input type="text" name="username" placeholder="Username" required>
+      <input type="email" name="email" placeholder="Email" required>
+      <input type="password" name="password" placeholder="Password" required>
+      <button type="submit">Register</button>
+    </form>
+  </div>
+
+  <script>
+    function showModal(id) {
+      document.getElementById(id).style.display = "block";
+    }
+    function closeModal(id) {
+      document.getElementById(id).style.display = "none";
+    }
+    window.onclick = function(event) {
+      ['loginModal', 'registerModal'].forEach(id => {
+        let modal = document.getElementById(id);
+        if (event.target == modal) modal.style.display = "none";
+      });
+    }
+  </script>
+</body>
+</html>
